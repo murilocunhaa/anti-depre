@@ -5,13 +5,13 @@ const elogioResultado = document.getElementById('elogioResultado');
 
 // Cria uma lista (array) de elogios. Você pode adicionar quantos quiser!
 const elogios = [
-    "possui uma energia contagiante!",
-    "tem um sorriso que ilumina o dia!",
-    "é mais incrível que um unicórnio dançando!",
-    "tem um coração de ouro.",
-    "deveria ser a oitava maravilha do mundo.",
-    "é a prova de que a perfeição existe.",
-    "tem um talento especial para fazer os outros felizes."
+    "é tao marmita que eu pagaria 15 reais pra te comer!",
+    "tem um jeitinho que corta pros dois lado!",
+    "pode ter perdido hoje, mas amanha perdera tambem",
+    "tem um chifre enorme.",
+    "deveria trabalhar de assombracao.",
+    "é tao horrivel que me doi no coracao.",
+    "é tao feia que faz os outros assustarem."
 ];
 
 // Adiciona um "ouvinte de evento" ao botão.
